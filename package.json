@@ -1,0 +1,11 @@
+{
+  "name": "aurorabot",
+  "version": "1.0.0",
+  "main": "index.js", 
+  "scripts": {
+    "start": "index.js"  
+  },
+  "dependencies": {
+    
+  }
+}
